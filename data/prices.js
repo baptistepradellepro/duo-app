@@ -1,33 +1,23 @@
 // Généré par tools/fetch-prices.mjs — ne pas modifier à la main.
 window.PRICES = {
- "updated": "2026-11-22",
+ "updated": "2026-11-29",
  "stores": {
   "Lidl": {
-   "oats": [
-    {
-     "name": "CROWNFIELD Fulgi de ovăz 450 g / 1 kg = 23,69 lei",
-     "price": 15.99,
-     "plus": 10.66,
-     "pack": 450,
-     "url": "https://www.lidl.ro/p/crownfield-fulgi-de-ovaz/p11135714",
-     "promo": true
-    }
-   ],
    "milk": [
     {
-     "name": "Pilos Lapte de consum 1 L",
-     "price": 4.29,
+     "name": "Pilos Lapte Barista UHT 1 L",
+     "price": 4.99,
      "pack": 1000,
-     "url": "https://www.lidl.ro/p/pilos-lapte-de-consum/p11540438",
+     "url": "https://www.lidl.ro/p/pilos-lapte-barista-uht/p11601148",
      "promo": true
     }
    ],
    "yogurt": [
     {
-     "name": "Pilos Iaurt cremos în stil grecesc 400 g",
-     "price": 3.99,
-     "pack": 400,
-     "url": "https://www.lidl.ro/p/pilos-iaurt-cremos-in-stil-grecesc/p11595903",
+     "name": "Iaurt bio cu specific grecesc 150 g",
+     "price": 2.99,
+     "pack": 150,
+     "url": "https://www.lidl.ro/p/iaurt-bio-cu-specific-grecesc/p11599677",
      "promo": true
     }
    ],
@@ -38,14 +28,38 @@ window.PRICES = {
      "pack": 1000,
      "url": "https://www.lidl.ro/p/banane/p11150766",
      "promo": true
+    },
+    {
+     "name": "Bio banane per kg",
+     "price": 8.99,
+     "plus": 6.99,
+     "pack": 1000,
+     "url": "https://www.lidl.ro/p/bio-banane/p11150996",
+     "promo": true
     }
    ],
    "egg": [
+    {
+     "name": "- Ouă M Sol 30 buc.",
+     "price": 23.99,
+     "pack": 30,
+     "url": "https://www.lidl.ro/p/oua-m-sol/p11311317",
+     "promo": true
+    },
     {
      "name": "DELUXE Cremă de lichior ouă 500 ml",
      "price": 39.99,
      "pack": 10,
      "url": "https://www.lidl.ro/p/deluxe-crema-de-lichior-oua/p11305719",
+     "promo": true
+    }
+   ],
+   "pasta": [
+    {
+     "name": "COMBINO Paste Bio 250 g",
+     "price": 8.99,
+     "pack": 250,
+     "url": "https://www.lidl.ro/p/combino-paste-bio/p11004659",
      "promo": true
     }
    ],
@@ -57,27 +71,33 @@ window.PRICES = {
      "pack": 425,
      "url": "https://www.lidl.ro/p/naut/p11002013",
      "promo": true
-    },
-    {
-     "name": "Campo Largo Năut 1 kg",
-     "price": 9.69,
-     "plus": 6.46,
-     "pack": 1000,
-     "url": "https://www.lidl.ro/p/campo-largo-naut/p11573862",
-     "promo": true
     }
    ],
    "tuna": [
     {
-     "name": "Nixe Ton în ulei de măsline 145 g / 1 kg = 54,81 lei",
-     "price": 8.39,
-     "plus": 5.59,
+     "name": "Nixe Ton în ulei de măsline extravirgin 145 g / 1 kg = 66,57 lei",
+     "price": 8.59,
+     "plus": 6.79,
      "pack": 145,
-     "url": "https://www.lidl.ro/p/nixe-ton-in-ulei-de-masline/p11210442",
+     "url": "https://www.lidl.ro/p/nixe-ton-in-ulei-de-masline-extravirgin/p11365239",
      "promo": true
     }
    ],
    "salmon": [
+    {
+     "name": "FRESH FISH TODAY File de păstrăv somonat per 100 g",
+     "price": 6.99,
+     "pack": 100,
+     "url": "https://www.lidl.ro/p/fresh-fish-today-file-de-pastrav-somonat/p11308578",
+     "promo": true
+    },
+    {
+     "name": "Ocean Fish File de păstrăv somonat 100 g",
+     "price": 9.99,
+     "pack": 100,
+     "url": "https://www.lidl.ro/p/ocean-fish-file-de-pastrav-somonat/p11600587",
+     "promo": true
+    },
     {
      "name": "File de somon condimentat 250 g / 1 kg = 95,96 lei",
      "price": 32.99,
@@ -85,16 +105,16 @@ window.PRICES = {
      "pack": 250,
      "url": "https://www.lidl.ro/p/file-de-somon-condimentat/p11150751",
      "promo": true
-    },
-    {
-     "name": "Deluxe Icre de somon sălbatic 50 g",
-     "price": 39.99,
-     "pack": 50,
-     "url": "https://www.lidl.ro/p/deluxe-icre-de-somon-salbatic/p11002757",
-     "promo": true
     }
    ],
    "potato": [
+    {
+     "name": "Cartofi albi per kg",
+     "price": 1.79,
+     "pack": 1000,
+     "url": "https://www.lidl.ro/p/cartofi-albi/p11029597",
+     "promo": true
+    },
     {
      "name": "Cartofi albi spălați 1 kg = 2,99 lei",
      "price": 8.99,
@@ -122,12 +142,31 @@ window.PRICES = {
      "promo": true
     }
    ],
+   "pepper": [
+    {
+     "name": "Ardei gras verde per kg",
+     "price": 13.99,
+     "plus": 9.99,
+     "pack": 1000,
+     "url": "https://www.lidl.ro/p/ardei-gras-verde/p11214401",
+     "promo": true
+    }
+   ],
    "oil": [
     {
      "name": "Deluxe Ulei de măsline 500 ml",
      "price": 39.99,
      "pack": 500,
      "url": "https://www.lidl.ro/p/deluxe-ulei-de-masline/p11210092",
+     "promo": true
+    }
+   ],
+   "peanut": [
+    {
+     "name": "MARIBEL Unt de arahide, bio 350 g",
+     "price": 12.99,
+     "pack": 350,
+     "url": "https://www.lidl.ro/p/maribel-unt-de-arahide-bio/p11007315",
      "promo": true
     }
    ],
@@ -140,10 +179,36 @@ window.PRICES = {
      "promo": true
     },
     {
-     "name": "Mere roșii, bio caserolă 1 kg",
-     "price": 6.99,
+     "name": "Mere roșii per kg",
+     "price": 3.29,
      "pack": 1000,
-     "url": "https://www.lidl.ro/p/mere-rosii-bio/p11151004",
+     "url": "https://www.lidl.ro/p/mere-rosii/p11150989",
+     "promo": true
+    }
+   ],
+   "chicken_thigh": [
+    {
+     "name": "- Pulpe inferioare de pui 600 g",
+     "price": 8.49,
+     "pack": 600,
+     "url": "https://www.lidl.ro/p/pulpe-inferioare-de-pui/p11573488",
+     "promo": true
+    },
+    {
+     "name": "- Pulpe de pui superioare, dezosate, fără piele 650 g / 1 kg = 19,99 lei",
+     "price": 16.49,
+     "plus": 12.99,
+     "pack": 650,
+     "url": "https://www.lidl.ro/p/pulpe-de-pui-superioare-dezosate-fara-piele/p11573472",
+     "promo": true
+    }
+   ],
+   "pork_mince": [
+    {
+     "name": "- Carne tocată porc 1 kg",
+     "price": 13.99,
+     "pack": 1000,
+     "url": "https://www.lidl.ro/p/carne-tocata-porc/p11598471",
      "promo": true
     }
    ],
@@ -176,50 +241,19 @@ window.PRICES = {
    ],
    "avocado": [
     {
-     "name": "Avocado Hass plasă 700 g / 1 kg = 12,84 lei",
-     "price": 14.99,
-     "plus": 8.99,
+     "name": "Avocado Hass per buc.",
+     "price": 3.99,
      "pack": 1,
-     "url": "https://www.lidl.ro/p/avocado-hass/p11029903",
-     "promo": true
-    }
-   ],
-   "mushroom": [
-    {
-     "name": "Ciuperci Champignon albe caserolă 500 g",
-     "price": 6.49,
-     "pack": 500,
-     "url": "https://www.lidl.ro/p/ciuperci-champignon-albe/p11029529",
+     "url": "https://www.lidl.ro/p/avocado-hass/p11150914",
      "promo": true
     }
    ],
    "fresh_tomato": [
     {
-     "name": "Mere roșii, bio caserolă 1 kg",
-     "price": 6.99,
+     "name": "Mere roșii per kg",
+     "price": 3.29,
      "pack": 1000,
-     "url": "https://www.lidl.ro/p/mere-rosii-bio/p11151004",
-     "promo": true
-    },
-    {
-     "name": "NATURELO Passata rustică de roșii 720 ml",
-     "price": 5.99,
-     "pack": 720,
-     "url": "https://www.lidl.ro/p/naturelo-passata-rustica-de-rosii/p11602689",
-     "promo": true
-    },
-    {
-     "name": "Roșii per kg",
-     "price": 8.99,
-     "pack": 1000,
-     "url": "https://www.lidl.ro/p/rosii/p11029800",
-     "promo": true
-    },
-    {
-     "name": "Roșii bio caserolă 500 g",
-     "price": 11.99,
-     "pack": 500,
-     "url": "https://www.lidl.ro/p/rosii-bio/p11028770",
+     "url": "https://www.lidl.ro/p/mere-rosii/p11150989",
      "promo": true
     }
    ],
@@ -230,24 +264,39 @@ window.PRICES = {
      "pack": 1000,
      "url": "https://www.lidl.ro/p/lamai/p11030083",
      "promo": true
-    }
-   ],
-   "pickles": [
+    },
     {
-     "name": "Freshona Castraveți murați 720 ml / 1 kg = 15,25 lei",
-     "price": 7.09,
-     "plus": 5.49,
-     "pack": 720,
-     "url": "https://www.lidl.ro/p/freshona-castraveti-murati/p11033085",
+     "name": "Lămâi cu coajă netratată plasă 500 g",
+     "price": 4.99,
+     "pack": 500,
+     "url": "https://www.lidl.ro/p/lamai-cu-coaja-netratata/p11150798",
      "promo": true
     }
    ],
    "butter": [
     {
+     "name": "Milbona Unt irlandez 250 g / 1 kg = 32,76 lei",
+     "price": 10.99,
+     "plus": 8.19,
+     "pack": 250,
+     "url": "https://www.lidl.ro/p/milbona-unt-irlandez/p11150432",
+     "promo": true
+    },
+    {
      "name": "Unt 200 g",
      "price": 13.49,
      "pack": 200,
      "url": "https://www.lidl.ro/p/unt/p11918844",
+     "promo": true
+    }
+   ],
+   "cream": [
+    {
+     "name": "Smântană pentru frișcă/gătit 200 ml / 1 L = 21,45 lei",
+     "price": 5.49,
+     "plus": 4.29,
+     "pack": 200,
+     "url": "https://www.lidl.ro/p/smantana-pentru-frisca-gatit/p11008555",
      "promo": true
     }
    ],
@@ -260,25 +309,6 @@ window.PRICES = {
      "promo": true
     }
    ],
-   "grated_cheese": [
-    {
-     "name": "Milbona Emmental 400 g / 1 kg = 33,73 lei",
-     "price": 18.29,
-     "plus": 13.49,
-     "pack": 400,
-     "url": "https://www.lidl.ro/p/milbona-emmental/p11001611",
-     "promo": true
-    }
-   ],
-   "cheese_slices": [
-    {
-     "name": "MILBONA Cheddar 200 g / 250 g",
-     "price": 8.99,
-     "pack": 200,
-     "url": "https://www.lidl.ro/p/milbona-cheddar/p11120785",
-     "promo": true
-    }
-   ],
    "telemea": [
     {
      "name": "Pilos Telemea de vacă 200 g",
@@ -288,10 +318,11 @@ window.PRICES = {
      "promo": true
     },
     {
-     "name": "Pilos Telemea maturată de oaie 300 g",
-     "price": 12.99,
-     "pack": 300,
-     "url": "https://www.lidl.ro/p/pilos-telemea-maturata-de-oaie/p11597375",
+     "name": "Milbona Telemea de vacă, în saramură 1 kg",
+     "price": 39.99,
+     "plus": 27.99,
+     "pack": 1000,
+     "url": "https://www.lidl.ro/p/milbona-telemea-de-vaca-in-saramura/p11008279",
      "promo": true
     }
    ],
@@ -306,15 +337,21 @@ window.PRICES = {
    ],
    "cream_cheese": [
     {
-     "name": "MILBONA Cremă de brânză proaspătă 300 g / 1 kg = 26,64 lei",
-     "price": 9.99,
-     "plus": 7.99,
-     "pack": 300,
-     "url": "https://www.lidl.ro/p/milbona-crema-de-branza-proaspata/p11030267",
+     "name": "MILBONA Cremă de brânză proaspătă 200 g",
+     "price": 5.49,
+     "pack": 200,
+     "url": "https://www.lidl.ro/p/milbona-crema-de-branza-proaspata/p11253813",
      "promo": true
     }
    ],
    "honey": [
+    {
+     "name": "Miere polifloră 900 g",
+     "price": 15.99,
+     "pack": 900,
+     "url": "https://www.lidl.ro/p/miere-poliflora/p11595267",
+     "promo": true
+    },
     {
      "name": "Deluxe Miere de Manuka 250 g",
      "price": 89.99,
@@ -333,21 +370,12 @@ window.PRICES = {
      "promo": true
     }
    ],
-   "passata": [
+   "mayonnaise": [
     {
-     "name": "NATURELO Passata rustică de roșii 720 ml",
-     "price": 5.99,
-     "pack": 720,
-     "url": "https://www.lidl.ro/p/naturelo-passata-rustica-de-rosii/p11602689",
-     "promo": true
-    }
-   ],
-   "mustard": [
-    {
-     "name": "CĂMARA NOASTRĂ Muștar 300 g",
-     "price": 2.99,
-     "pack": 300,
-     "url": "https://www.lidl.ro/p/camara-noastra-mustar/p11697392",
+     "name": "Sos de maioneză 500 ml",
+     "price": 7.99,
+     "pack": 500,
+     "url": "https://www.lidl.ro/p/sos-de-maioneza/p11259976",
      "promo": true
     }
    ],
@@ -386,22 +414,22 @@ window.PRICES = {
      "promo": true
     }
    ],
-   "chicken_mince": [
+   "turkey": [
     {
-     "name": "- Carne tocată din piept și pulpă de pui 500 g",
-     "price": 9.59,
-     "pack": 500,
-     "url": "https://www.lidl.ro/p/carne-tocata-din-piept-si-pulpa-de-pui/p11574558",
+     "name": "- Piept de curcan dezosat per 100 g",
+     "price": 5.79,
+     "plus": 4.49,
+     "pack": 100,
+     "url": "https://www.lidl.ro/p/piept-de-curcan-dezosat/p11408640",
      "promo": true
     }
    ],
-   "jam": [
+   "duck": [
     {
-     "name": "Gem extra de căpșuni 450 g / 1 kg = 17,76 lei",
-     "price": 9.99,
-     "plus": 7.99,
-     "pack": 450,
-     "url": "https://www.lidl.ro/p/gem-extra-de-capsuni/p11009826",
+     "name": "Pulpe de rață per 100 g",
+     "price": 4.69,
+     "pack": 100,
+     "url": "https://www.lidl.ro/p/pulpe-de-rata/p11407886",
      "promo": true
     }
    ],
@@ -413,25 +441,28 @@ window.PRICES = {
      "url": "https://www.lidl.ro/p/solevita-suc-de-portocale-presat-direct/p11253938",
      "promo": true
     }
+   ],
+   "orange": [
+    {
+     "name": "Portocale per kg",
+     "price": 4.99,
+     "pack": 1000,
+     "url": "https://www.lidl.ro/p/portocale/p11150785",
+     "promo": true
+    }
    ]
   },
   "Auchan": {
    "oats": [
     {
      "name": "Fulgi de ovaz Auchan, 500 g",
-     "price": 3.99,
+     "price": 4.39,
      "pack": 500,
      "url": "https://www.auchan.ro/fulgi-de-ovaz-auchan-500-g/p"
     },
     {
-     "name": "Fulgi de ovaz fin Pirifan, 500 g",
-     "price": 6.59,
-     "pack": 500,
-     "url": "https://www.auchan.ro/fulgi-de-ovaz-fin-pirifan-500-g/p"
-    },
-    {
      "name": "Fulgi de ovaz clasic Pirifan, 500 g",
-     "price": 6.85,
+     "price": 6.89,
      "pack": 500,
      "url": "https://www.auchan.ro/fulgi-de-ovaz-clasic-pirifan-500-g/p"
     },
@@ -442,10 +473,10 @@ window.PRICES = {
      "url": "https://www.auchan.ro/fulgi-de-ovaz-fini-sanovita-750-g/p"
     },
     {
-     "name": "Fulgi de ovaz moi Solaris, 400 g",
-     "price": 7.99,
-     "pack": 400,
-     "url": "https://www.auchan.ro/fulgi-de-ovaz-moi-solaris-400-g/p"
+     "name": "Fulgi fini de ovaz Fortin, 500 g",
+     "price": 8.79,
+     "pack": 500,
+     "url": "https://www.auchan.ro/fulgi-de-ovaz-fortin-500-g/p"
     }
    ],
    "milk": [
@@ -454,6 +485,12 @@ window.PRICES = {
      "price": 5.59,
      "pack": 1000,
      "url": "https://www.auchan.ro/lapte-integral-pouce-3-5-grasime-1-l/p"
+    },
+    {
+     "name": "Lapte de consum Bucovina, 1.5% grasime, 1 l",
+     "price": 5.99,
+     "pack": 1000,
+     "url": "https://www.auchan.ro/lapte-de-consum-bucovina-15-grasime-1-l/p"
     },
     {
      "name": "Lapte de consum integral Auchan, 3.5% grasime, 1 l",
@@ -466,12 +503,6 @@ window.PRICES = {
      "price": 6.39,
      "pack": 1000,
      "url": "https://www.auchan.ro/lapte-integral-uht-auchan-3-5-grasime-1-l/p"
-    },
-    {
-     "name": "Lapte de consum integral Napolact, 3.5% grasime, 1 l",
-     "price": 7.29,
-     "pack": 1000,
-     "url": "https://www.auchan.ro/lapte-de-consum-napolact-3-5-grasime-1-l/p"
     }
    ],
    "yogurt": [
@@ -509,7 +540,7 @@ window.PRICES = {
    "banana": [
     {
      "name": "Banane, +/- 1 kg",
-     "price": 4.99,
+     "price": 6.99,
      "pack": 1000,
      "url": "https://www.auchan.ro/banane-1-kg/p"
     },
@@ -522,14 +553,8 @@ window.PRICES = {
    ],
    "egg": [
     {
-     "name": "Oua de gaina Pouce, marimea M, cod 2, 30 bucati",
-     "price": 33.99,
-     "pack": 30,
-     "url": "https://www.auchan.ro/oua-de-gaina-pouce-marimea-m-cod-2-30-bucati/p"
-    },
-    {
      "name": "Oua de gaina George Standard Lucky Premium, marimea M, cod 3, 30 bucati",
-     "price": 36.99,
+     "price": 25,
      "pack": 30,
      "url": "https://www.auchan.ro/oua-de-gaina-george-standard-lucky-premium-marimea-m-cod-3-30-bucati/p"
     },
@@ -538,6 +563,12 @@ window.PRICES = {
      "price": 38.99,
      "pack": 30,
      "url": "https://www.auchan.ro/oua-de-gaina-toneli-marime-ml-30-bucati/p"
+    },
+    {
+     "name": "Oua de gaina Bravito, marimea M/L, cod 2, 8 bucati",
+     "price": 10.49,
+     "pack": 8,
+     "url": "https://www.auchan.ro/oua-de-gaina-bravito-marimea-m-l-cod-2-8-bucati/p"
     },
     {
      "name": "Oua de gaina, Albert, marime M, cod 3, 10 bucati",
@@ -554,16 +585,16 @@ window.PRICES = {
    ],
    "bread": [
     {
+     "name": "Paine cu faina integrala Deplina, 500 g",
+     "price": 6.19,
+     "pack": 500,
+     "url": "https://www.auchan.ro/paine-cu-faina-integrala-deplina-500g/p"
+    },
+    {
      "name": "Paine din faina dietetica-integrala de grau Vel Pitar, feliata, 500 g",
      "price": 6.29,
      "pack": 500,
      "url": "https://www.auchan.ro/paine-din-faina-dietetica-integrala-de-grau-vel-pitar-feliata-500-g/p"
-    },
-    {
-     "name": "Paine prajita din faina integrala cu sare Eti Biscotte Toast Classic, 143 g",
-     "price": 2,
-     "pack": 143,
-     "url": "https://www.auchan.ro/paine-prajita-din-faina-integrala-cu-sare-eti-biscotte-toast-classic-143-g/p"
     },
     {
      "name": "Paine campeneasca integrala Vel Pitar, 600 g",
@@ -572,24 +603,16 @@ window.PRICES = {
      "url": "https://www.auchan.ro/paine-campeneasca-integrala-vel-pitar-600g/p"
     },
     {
-     "name": "Paine toast integrala KB, 600 g",
-     "price": 9.99,
-     "pack": 600,
-     "url": "https://www.auchan.ro/paine-toast-integrala-karamolegos-bakery-600-g/p"
+     "name": "Paine rotunda integrala Bonpana, feliata, 400 g",
+     "price": 6.19,
+     "pack": 400,
+     "url": "https://www.auchan.ro/paine-rotunda-integrala-bonpana-feliata-400-g/p"
     },
     {
      "name": "Mini bucati de paine prajita cu 22% faina integrala de grau cu susan Diatosta, 90 g",
      "price": 6.99,
      "pack": 90,
      "url": "https://www.auchan.ro/mini-bucati-de-paine-prajita-cu-22-faina-integrala-de-grau-cu-susan-diatosta-90-g/p"
-    }
-   ],
-   "chicken": [
-    {
-     "name": "Piept de pui vidat Caroli, +/- 300 g",
-     "price": 59.99,
-     "pack": 300,
-     "url": "https://www.auchan.ro/piept-de-pui-vidat-caroli-300-g/p"
     }
    ],
    "rice": [
@@ -644,10 +667,10 @@ window.PRICES = {
      "url": "https://www.auchan.ro/paste-fainoase-cu-ou-penne-monte-banato-400-g/p"
     },
     {
-     "name": "Paste fainoase Panzani Penne, 400 g",
-     "price": 5.89,
-     "pack": 400,
-     "url": "https://www.auchan.ro/paste-fainoase-panzani-penne-400-g/p"
+     "name": "Paste penne rigate Auchan Tavola in Italia, 500 g",
+     "price": 6.99,
+     "pack": 500,
+     "url": "https://www.auchan.ro/paste-penne-rigate-auchan-tavola-in-italia-500g/p"
     },
     {
      "name": "Paste scurte Di Bari pennette al peperoncino, 250 g",
@@ -726,12 +749,6 @@ window.PRICES = {
      "price": 7.49,
      "pack": 330,
      "url": "https://www.auchan.ro/conserva-de-naut-daucy-330-g/p"
-    },
-    {
-     "name": "Naut in conserva D'aucy, 150 g",
-     "price": 4.69,
-     "pack": 150,
-     "url": "https://www.auchan.ro/naut-in-conserva-daucy-150g/p"
     }
    ],
    "tuna": [
@@ -766,12 +783,6 @@ window.PRICES = {
      "price": 85.9,
      "pack": 1000,
      "url": "https://www.auchan.ro/somon-file-filiera-auchan-500-g/p"
-    },
-    {
-     "name": "Somon file Defish, 4 x 100 g",
-     "price": 67.29,
-     "pack": 400,
-     "url": "https://www.auchan.ro/somon-file-defish-4-x-100-g/p"
     },
     {
      "name": "Somon file Frosta, 2 bucati, 180 g",
@@ -835,13 +846,13 @@ window.PRICES = {
    "spinach": [
     {
      "name": "Spanac congelat Edenia, 1Kg",
-     "price": 17.49,
+     "price": 18.29,
      "pack": 1000,
      "url": "https://www.auchan.ro/spanac-congelat-edenia-1kg/p"
     },
     {
      "name": "Spanac congelat Piramida, 350g",
-     "price": 7.69,
+     "price": 8.99,
      "pack": 350,
      "url": "https://www.auchan.ro/spanac-congelat-piramida-350g/p"
     }
@@ -889,12 +900,18 @@ window.PRICES = {
    "pepper": [
     {
      "name": "Ardei gras in 3 culori, 350g",
-     "price": 8.19,
+     "price": 8.99,
      "pack": 350,
      "url": "https://www.auchan.ro/ardei-gras-in-3-culori-350g/p"
     }
    ],
    "oil": [
+    {
+     "name": "Ulei de masline Giana Sansa, 1 l",
+     "price": 22.99,
+     "pack": 1000,
+     "url": "https://www.auchan.ro/ulei-de-masline-giana-sansa-1-l/p"
+    },
     {
      "name": "Ulei de masline extravirgin Kriton Sodeia, 5 l",
      "price": 149,
@@ -914,12 +931,6 @@ window.PRICES = {
      "url": "https://www.auchan.ro/ulei-de-masline-extravirgin-abril-1-l/p"
     },
     {
-     "name": "Ulei de masline extravirgin Costa d'Oro, cu aciditate scazuta, 0.75 l",
-     "price": 39.49,
-     "pack": 750,
-     "url": "https://www.auchan.ro/ulei-de-masline-extravirgin-costa-d-oro-cu-aciditate-scazuta-0-5-l/p"
-    },
-    {
      "name": "Ulei de masline extravirgin Campo Dorato, 250 ml",
      "price": 20.29,
      "pack": 250,
@@ -928,16 +939,16 @@ window.PRICES = {
    ],
    "cheese": [
     {
-     "name": "Branza de vaci proaspata Delaco, 0.2% grasime, 250 g",
-     "price": 6.49,
-     "pack": 250,
-     "url": "https://www.auchan.ro/branza-de-vaci-delaco-proaspata-0-2-grasime-250-g/p"
+     "name": "Branza slaba de vaci Prodlacta, proaspata, 500 g",
+     "price": 9.5,
+     "pack": 500,
+     "url": "https://www.auchan.ro/branza-slaba-de-vaci-prodlacta-proaspata-500-g/p"
     },
     {
-     "name": "Branza de vaci proaspata Delaco, 4.4% grasime, 250 g",
-     "price": 6.79,
-     "pack": 250,
-     "url": "https://www.auchan.ro/branza-de-vaci-delaco-proaspata-4-4-grasime-250-g/p"
+     "name": "Branza grasa de vaci Prodlacta, proaspata, 500 g",
+     "price": 10,
+     "pack": 500,
+     "url": "https://www.auchan.ro/branza-grasa-de-vaci-prodlacta-proaspata-500-g/p"
     },
     {
      "name": "Branza de vaci dietetica Auchan, 0.5% grasime, 200 g",
@@ -960,12 +971,6 @@ window.PRICES = {
    ],
    "peanut": [
     {
-     "name": "Unt de arahide Go On Smooth, 500 g",
-     "price": 21.99,
-     "pack": 500,
-     "url": "https://www.auchan.ro/unt-de-arahide-go-on-smooth-500-g/p"
-    },
-    {
      "name": "Unt de arahide cu caramel sarat Go On, 350 g",
      "price": 16.99,
      "pack": 350,
@@ -984,8 +989,14 @@ window.PRICES = {
      "url": "https://www.auchan.ro/unt-de-arahide-go-on-crunchy-500-g/p"
     },
     {
+     "name": "Unt de arahide crocant Nutline, 340 g",
+     "price": 35.99,
+     "pack": 340,
+     "url": "https://www.auchan.ro/unt-de-arahide-crocant-nutline-340-g/p"
+    },
+    {
      "name": "Unt de arahide Bonne Maman, 325 g",
-     "price": 37.49,
+     "price": 39.99,
      "pack": 325,
      "url": "https://www.auchan.ro/unt-de-arahide-bonne-maman-325-g/p"
     }
@@ -1085,15 +1096,21 @@ window.PRICES = {
    "pork_mince": [
     {
      "name": "Carne tocata de porc Auchan, 1 kg",
-     "price": 19.29,
+     "price": 14.99,
      "pack": 1000,
      "url": "https://www.auchan.ro/carne-tocata-de-porc-auchan-1kg/p"
+    },
+    {
+     "name": "Carne tocata de porc din spata Auchan, 500 g",
+     "price": 13.59,
+     "pack": 500,
+     "url": "https://www.auchan.ro/carne-tocata-de-porc-din-spata-auchan-500-g/p"
     }
    ],
    "beef_mince": [
     {
      "name": "Carne tocata de vita Auchan, 500 g",
-     "price": 19.99,
+     "price": 22.39,
      "pack": 500,
      "url": "https://www.auchan.ro/carne-tocata-de-vita-auchan-530g/p"
     },
@@ -1113,21 +1130,21 @@ window.PRICES = {
     },
     {
      "name": "Sunca presata de pui Caroli, 650g",
-     "price": 31.99,
+     "price": 33.99,
      "pack": 650,
      "url": "https://www.auchan.ro/sunca-presata-de-pui-caroli-650g/p"
-    },
-    {
-     "name": "Sunca de pui feliata Auchan, 150 g",
-     "price": 7.79,
-     "pack": 150,
-     "url": "https://www.auchan.ro/sunca-de-pui-feliata-auchan-150-g/p"
     },
     {
      "name": "Sunca de pui feliata Aldis, 400 g",
      "price": 20.99,
      "pack": 400,
      "url": "https://www.auchan.ro/sunca-de-pui-feliata-aldis-400-g/p"
+    },
+    {
+     "name": "Sunca din piept de pui Sissi, 650 g",
+     "price": 41.39,
+     "pack": 650,
+     "url": "https://www.auchan.ro/sunca-din-piept-de-pui-sissi-650-g/p"
     },
     {
      "name": "Sunca de pui feliata Meda, 100 g",
@@ -1145,7 +1162,7 @@ window.PRICES = {
     },
     {
      "name": "Taitei pentru ramen Shan Shi, 250 g",
-     "price": 9.99,
+     "price": 9.79,
      "pack": 250,
      "url": "https://www.auchan.ro/taitei-pentru-ramen-shan-shi-250-g/p"
     }
@@ -1153,7 +1170,7 @@ window.PRICES = {
    "rice_noodles": [
     {
      "name": "Taitei de orez Vermicelli Asian Flavours, 400 g",
-     "price": 14.99,
+     "price": 14.49,
      "pack": 400,
      "url": "https://www.auchan.ro/taitei-de-orez-vermicelli-asian-flavours-400-g/p"
     },
@@ -1170,10 +1187,10 @@ window.PRICES = {
      "url": "https://www.auchan.ro/taitei-din-orez-vermicelli-pantai-400-g/p"
     },
     {
-     "name": "Taitei din orez panglica Pantai, 400 g",
-     "price": 19.49,
-     "pack": 400,
-     "url": "https://www.auchan.ro/taitei-din-orez-panglica-pantai-400-g/p"
+     "name": "Taitei din orez Auchan, 200 g",
+     "price": 9.99,
+     "pack": 200,
+     "url": "https://www.auchan.ro/taitei-din-orez-auchan-200g/p"
     }
    ],
    "rice_paper": [
@@ -1187,13 +1204,13 @@ window.PRICES = {
    "sushi_rice": [
     {
      "name": "Orez pentru sushi Auchan, 500 g",
-     "price": 8.99,
+     "price": 9.99,
      "pack": 500,
      "url": "https://www.auchan.ro/orez-pentru-sushi-auchan-500g/p"
     },
     {
      "name": "Orez pentru sushi Aron Rice, 2 x 500 g",
-     "price": 26.79,
+     "price": 28.99,
      "pack": 1000,
      "url": "https://www.auchan.ro/orez-pentru-sushi-aron-rice-2-x-500-g/p"
     }
@@ -1330,10 +1347,10 @@ window.PRICES = {
      "url": "https://www.auchan.ro/bagheta-frantuzeasca-cu-maia-auchan-300-g/p"
     },
     {
-     "name": "Sandwich bagheta cu sunca Auchan, 200 g",
-     "price": 9.99,
+     "name": "Bagheta magica One Two Fun, cu lumini si sunete, diverse modele",
+     "price": 22.02,
      "pack": 1,
-     "url": "https://www.auchan.ro/sandwich-bagheta-cu-sunca-auchan-200-g/p"
+     "url": "https://www.auchan.ro/bagheta-magica-one-two-fun-cu-lumini-si-sunete-diverse-modele/p"
     },
     {
      "name": "Bagheta Magica Set de Magie AS - Magie pentru copii",
@@ -1377,7 +1394,7 @@ window.PRICES = {
     },
     {
      "name": "Cartofi pai congelati 10mm Fantasy , 2.5Kg",
-     "price": 32.89,
+     "price": 35.29,
      "pack": 2500,
      "url": "https://www.auchan.ro/cartofi-pai-congelati-10mm-fantasy-2-5kg/p"
     },
@@ -1397,7 +1414,7 @@ window.PRICES = {
     },
     {
      "name": "Avocado ECO, pret pe bucata",
-     "price": 7.49,
+     "price": 6.99,
      "pack": 1,
      "url": "https://www.auchan.ro/avocado-eco-pret-pe-bucata/p"
     },
@@ -1461,7 +1478,7 @@ window.PRICES = {
     },
     {
      "name": "Ghimbir Kamis 15g",
-     "price": 4.49,
+     "price": 4.89,
      "pack": 15,
      "url": "https://www.auchan.ro/ghimbir-kamis-15g/p"
     }
@@ -1477,7 +1494,7 @@ window.PRICES = {
    "cabbage": [
     {
      "name": "Varza alba, +/- 3 kg",
-     "price": 1.19,
+     "price": 1.59,
      "pack": 3000,
      "url": "https://www.auchan.ro/varza-alba-3-kg/p"
     },
@@ -1530,16 +1547,16 @@ window.PRICES = {
    ],
    "eggplant": [
     {
+     "name": "Vinete, +/- 1 kg",
+     "price": 9.99,
+     "pack": 1000,
+     "url": "https://www.auchan.ro/vinete-1-kg/p"
+    },
+    {
      "name": "Vinete congelate Piramida, 1Kg",
      "price": 14.49,
      "pack": 1000,
      "url": "https://www.auchan.ro/vinete-congelate-piramida-1kg/p"
-    },
-    {
-     "name": "Vinete, +/- 1 kg",
-     "price": 14.99,
-     "pack": 1000,
-     "url": "https://www.auchan.ro/vinete-1-kg/p"
     },
     {
      "name": "Vinete intregi Casa Taraneasca, 500 g",
@@ -1549,21 +1566,15 @@ window.PRICES = {
     },
     {
      "name": "Vinete a la grecque cu branza de capra si masline negre congelate Auchan, 900 g",
-     "price": 27.99,
+     "price": 28.99,
      "pack": 900,
      "url": "https://www.auchan.ro/vinete-a-la-grecque-cu-branza-de-capra-si-masline-negre-congelate-auchan-900g/p"
     }
    ],
    "mushroom": [
     {
-     "name": "Ciuperci Champignon taiate Auchan, 800 g",
-     "price": 11.89,
-     "pack": 800,
-     "url": "https://www.auchan.ro/ciuperci-champignon-taiate-auchan-800-g/p"
-    },
-    {
      "name": "Ciuperci champignon Auchan, 450g",
-     "price": 6.99,
+     "price": 7.79,
      "pack": 450,
      "url": "https://www.auchan.ro/ciuperci-champignon-auchan-450g/p"
     },
@@ -1601,15 +1612,15 @@ window.PRICES = {
     },
     {
      "name": "Castraveti Fabio, +/- 500g",
-     "price": 12.99,
+     "price": 9.99,
      "pack": 500,
      "url": "https://www.auchan.ro/castraveti-fabio-500-g/p"
     },
     {
-     "name": "Castraveti cornichon Auchan, 360 g",
-     "price": 12.99,
-     "pack": 360,
-     "url": "https://www.auchan.ro/castraveti-cornichon-auchan-360-g/p"
+     "name": "Castraveti snack, 250 g",
+     "price": 9.99,
+     "pack": 250,
+     "url": "https://www.auchan.ro/castraveti-snack-250-g/p"
     }
    ],
    "fresh_tomato": [
@@ -1633,7 +1644,7 @@ window.PRICES = {
     },
     {
      "name": "Rosii prunisoare la caserola, 500g",
-     "price": 10.99,
+     "price": 9.49,
      "pack": 500,
      "url": "https://www.auchan.ro/rosii-prunisoare-la-caserola-500g/p"
     },
@@ -1655,7 +1666,7 @@ window.PRICES = {
    "beetroot": [
     {
      "name": "Sfecla rosie, +/- 1 kg",
-     "price": 2.49,
+     "price": 1.69,
      "pack": 1000,
      "url": "https://www.auchan.ro/sfecla-rosie-1-kg/p"
     },
@@ -1688,20 +1699,20 @@ window.PRICES = {
      "url": "https://www.auchan.ro/patrunjel-pouce-8-g/p"
     },
     {
-     "name": "Patrunjel Auchan, 8g",
-     "price": 1.29,
-     "pack": 1,
-     "url": "https://www.auchan.ro/patrunjel-auchan-8g/p"
-    },
-    {
      "name": "Patrunjel, pret/legatura",
      "price": 1.39,
      "pack": 1,
      "url": "https://www.auchan.ro/patrunjel-romanesc-pretlegatura/p"
     },
     {
+     "name": "Patrunjel Auchan, 8g",
+     "price": 1.39,
+     "pack": 1,
+     "url": "https://www.auchan.ro/patrunjel-auchan-8g/p"
+    },
+    {
      "name": "Patrunjel Cosmin, 8g",
-     "price": 1.65,
+     "price": 1.89,
      "pack": 1,
      "url": "https://www.auchan.ro/patrunjel-cosmin-8g/p"
     }
@@ -1838,12 +1849,6 @@ window.PRICES = {
    ],
    "cream": [
     {
-     "name": "Smantana de gatit UHT Pouce, 15% grasime, 200 ml",
-     "price": 4.79,
-     "pack": 200,
-     "url": "https://www.auchan.ro/smantana-lichida-uht-pouce-15-grasime-200-ml/p"
-    },
-    {
      "name": "Smantana pentru gatit Meggle, 10% grasime, 0.5 l",
      "price": 12.49,
      "pack": 500,
@@ -1856,8 +1861,14 @@ window.PRICES = {
      "url": "https://www.auchan.ro/smantana-pentru-gatit-meggle-20-grasime-1-l/p"
     },
     {
+     "name": "Smantana de gatit UHT LaDorna, 15% grasime, 500 ml",
+     "price": 13.99,
+     "pack": 500,
+     "url": "https://www.auchan.ro/smantana-de-gatit-uht-ladorna-15-grasime-500-ml/p"
+    },
+    {
      "name": "Smantana pentru gatit Meggle, 10% grasime, 200 g",
-     "price": 5.99,
+     "price": 6.29,
      "pack": 200,
      "url": "https://www.auchan.ro/smantana-pentru-gatit-meggle-10-grasime-200-g/p"
     }
@@ -1897,19 +1908,13 @@ window.PRICES = {
    "mozzarella": [
     {
      "name": "Branza Mozzarella Auchan, 350 g",
-     "price": 14.29,
+     "price": 14.99,
      "pack": 350,
      "url": "https://www.auchan.ro/branza-mozzarella-auchan-350-g/p"
     },
     {
-     "name": "Mozzarella Galbani, 200 g",
-     "price": 10,
-     "pack": 200,
-     "url": "https://www.auchan.ro/mozzarella-galbani-200-g/p"
-    },
-    {
      "name": "Mozzarella Delaco, 125 g",
-     "price": 6.49,
+     "price": 6.55,
      "pack": 125,
      "url": "https://www.auchan.ro/mozzarella-delaco-125-g/p"
     },
@@ -1918,6 +1923,12 @@ window.PRICES = {
      "price": 39.69,
      "pack": 750,
      "url": "https://www.auchan.ro/mozzarella-gourmet-delaco-750-g/p"
+    },
+    {
+     "name": "Mozzarella baton Monor, 145 g",
+     "price": 7.99,
+     "pack": 145,
+     "url": "https://www.auchan.ro/mozzarella-baton-monor-145-g/p"
     },
     {
      "name": "Mozzarella de vaca Buonsapore Trevisanalat, 100 g",
@@ -1929,7 +1940,7 @@ window.PRICES = {
    "cheese_slices": [
     {
      "name": "Cheddar felii Delaco DeSenvis, 400 g",
-     "price": 31.99,
+     "price": 32.49,
      "pack": 400,
      "url": "https://www.auchan.ro/cheddar-felii-delaco-desenvis-400-g/p"
     },
@@ -1940,16 +1951,10 @@ window.PRICES = {
      "url": "https://www.auchan.ro/branza-cheddar-auchan-felii-150-g/p"
     },
     {
-     "name": "Branza cheddar rosie felii Kerrygold, 150 g",
-     "price": 14.79,
-     "pack": 150,
-     "url": "https://www.auchan.ro/branza-cheddar-rosie-felii-kerry-gold-150-g/p"
-    },
-    {
-     "name": "Branza cheddar alba felii Kerrygold, 150 g",
-     "price": 14.79,
-     "pack": 150,
-     "url": "https://www.auchan.ro/branza-cheddar-alba-felii-kerry-gold-150-g/p"
+     "name": "Cheddar fara lactoza Meggle, felii, 130 g",
+     "price": 13.03,
+     "pack": 130,
+     "url": "https://www.auchan.ro/cheddar-fara-lactoza-meggle-felii-130g/p"
     },
     {
      "name": "Branza Cheddar felii President, 100 g",
@@ -1960,22 +1965,16 @@ window.PRICES = {
    ],
    "telemea": [
     {
-     "name": "Branza telemea de vaca Pouce, 200 g",
-     "price": 7.99,
-     "pack": 200,
-     "url": "https://www.auchan.ro/branza-telemea-de-vaca-pouce-200-g/p"
-    },
-    {
      "name": "Telemea de vaca in saramura Auchan, 500 g",
      "price": 19.99,
      "pack": 500,
      "url": "https://www.auchan.ro/telemea-de-vaca-in-saramura-auchan-500-g/p"
     },
     {
-     "name": "Telemea de vaca maturata in saramura Delaco, 800 g",
-     "price": 31.99,
-     "pack": 800,
-     "url": "https://www.auchan.ro/telemea-de-vaca-maturata-delaco-in-saramura-800-g/p"
+     "name": "Branza telemea de vaca Pouce, 200 g",
+     "price": 8.29,
+     "pack": 200,
+     "url": "https://www.auchan.ro/branza-telemea-de-vaca-pouce-200-g/p"
     },
     {
      "name": "Telemea de vaca Hochland, 350 g",
@@ -1984,10 +1983,16 @@ window.PRICES = {
      "url": "https://www.auchan.ro/telemea-de-vaca-hochland-350-g/p"
     },
     {
-     "name": "Telemea de vaca cu verdeata Hochland, 150 g",
-     "price": 10.49,
+     "name": "Telemea de vaca Auchan, 400 g",
+     "price": 16.99,
+     "pack": 400,
+     "url": "https://www.auchan.ro/telemea-de-vaca-auchan-400-g/p"
+    },
+    {
+     "name": "Telemea de vaca light Hochland, 150 g",
+     "price": 10.79,
      "pack": 150,
-     "url": "https://www.auchan.ro/telemea-de-vaca-cu-verdeata-hochland-150-g/p"
+     "url": "https://www.auchan.ro/telemea-de-vaca-light-hochland-150-g/p"
     }
    ],
    "parmesan": [
@@ -2012,16 +2017,16 @@ window.PRICES = {
    ],
    "cream_cheese": [
     {
-     "name": "Crema de branza condimentata Mirdatod, 100 g",
-     "price": 2.19,
-     "pack": 100,
-     "url": "https://www.auchan.ro/crema-de-branza-condimentata-mirdatod-100-g/p"
-    },
-    {
      "name": "Crema de branza Gordon, 125 g",
      "price": 3,
      "pack": 125,
      "url": "https://www.auchan.ro/crema-de-branza-gordon-125-g/p"
+    },
+    {
+     "name": "Crema de branza condimentata Mirdatod, 100 g",
+     "price": 2.59,
+     "pack": 100,
+     "url": "https://www.auchan.ro/crema-de-branza-condimentata-mirdatod-100-g/p"
     },
     {
      "name": "Crema de branza Olympus, 21% grasime, 200 g",
@@ -2074,6 +2079,18 @@ window.PRICES = {
      "price": 1.19,
      "pack": 10,
      "url": "https://www.auchan.ro/drojdie-uscata-pakmaya-10g/p"
+    },
+    {
+     "name": "Drojdie uscata Kamis, 6 x 8 g",
+     "price": 8.99,
+     "pack": 48,
+     "url": "https://www.auchan.ro/drojdie-uscata-kamis-6-x-8-g/p"
+    },
+    {
+     "name": "Drojdie uscata Dr. Oetker, 7 g",
+     "price": 1.35,
+     "pack": 7,
+     "url": "https://www.auchan.ro/drojdie-uscata-dr--oetker-7-g/p"
     }
    ],
    "baking_powder": [
@@ -2124,26 +2141,26 @@ window.PRICES = {
    ],
    "honey": [
     {
-     "name": "Miere poliflora Pouce, tub, 500 g",
-     "price": 11.49,
-     "pack": 500,
-     "url": "https://www.auchan.ro/miere-poliflora-pouce-tub-500-g/p"
-    },
-    {
-     "name": "Miere poliflora Pouce, 900 g",
-     "price": 20.99,
-     "pack": 900,
-     "url": "https://www.auchan.ro/miere-poliflora-auchan-900-g/p"
-    },
-    {
      "name": "Miere poliflora Auchan 400 g",
      "price": 9.99,
      "pack": 400,
      "url": "https://www.auchan.ro/miere-poliflora-auchan-400-g/p"
     },
     {
+     "name": "Miere poliflora Pouce, tub, 500 g",
+     "price": 12.49,
+     "pack": 500,
+     "url": "https://www.auchan.ro/miere-poliflora-pouce-tub-500-g/p"
+    },
+    {
+     "name": "Miere poliflora Pouce, 900 g",
+     "price": 22.99,
+     "pack": 900,
+     "url": "https://www.auchan.ro/miere-poliflora-auchan-900-g/p"
+    },
+    {
      "name": "Miere poliflora Auchan, 950 g",
-     "price": 26.49,
+     "price": 28.99,
      "pack": 950,
      "url": "https://www.auchan.ro/miere-poliflora-auchan-950-g/p"
     },
@@ -2168,16 +2185,16 @@ window.PRICES = {
      "url": "https://www.auchan.ro/ulei-de-floarea-soarelui-auchan-1-l/p"
     },
     {
-     "name": "Ulei de floarea soarelui bogat in Vitamina E Spornic, 2 l",
-     "price": 16.49,
-     "pack": 2000,
-     "url": "https://www.auchan.ro/ulei-de-floarea-soarelui-bogat-in-vitamina-e-spornic-2-l/p"
-    },
-    {
      "name": "Ulei de floarea soarelui Floarea de Aur, 1 l",
      "price": 8.29,
      "pack": 1000,
      "url": "https://www.auchan.ro/ulei-de-floarea-soarelui-floarea-de-aur-1-l/p"
+    },
+    {
+     "name": "Ulei de floarea soarelui rafinat cu vitamina D Bunatati de la Bunica, 1.8 l",
+     "price": 15.59,
+     "pack": 1800,
+     "url": "https://www.auchan.ro/ulei-de-floarea-soarelui-rafinat-cu-vitamina-d-bunatati-de-la-bunica-18-l/p"
     },
     {
      "name": "Sos Bechamel UHT pe baza de ulei de seminte de floarea soarelui Gran Cucina, 500 g",
@@ -2192,6 +2209,12 @@ window.PRICES = {
      "price": 3.99,
      "pack": 500,
      "url": "https://www.auchan.ro/pasta-de-rosii-auchan-passata-500-g/p"
+    },
+    {
+     "name": "Passata de rosii Auchan Tavola in Italia, 680 g",
+     "price": 9.99,
+     "pack": 680,
+     "url": "https://www.auchan.ro/passata-de-rosii-auchan-tavola-in-italia-680g/p"
     },
     {
      "name": "Pulpa de rosii Passata Olympia 750 ml",
@@ -2209,21 +2232,21 @@ window.PRICES = {
     },
     {
      "name": "Pasta de tomate Auchan concentratie 24%, 720g",
-     "price": 9.15,
+     "price": 9.99,
      "pack": 720,
      "url": "https://www.auchan.ro/pasta-de-tomate-auchan-concentratie-24--720g/p"
+    },
+    {
+     "name": "Pasta de tomate Mutti Passata 700 g",
+     "price": 11.89,
+     "pack": 700,
+     "url": "https://www.auchan.ro/pasta-de-tomate-mutti-passata-700-g/p"
     },
     {
      "name": "Pasta de tomate Auchan, concentratie 24%, 300 g",
      "price": 5.49,
      "pack": 300,
      "url": "https://www.auchan.ro/pasta-de-tomate-auchan-concentratie-24--300g/p"
-    },
-    {
-     "name": "Pasta de tomate Home Garden 930 g",
-     "price": 22.99,
-     "pack": 930,
-     "url": "https://www.auchan.ro/pasta-de-tomate-home-garden-930-g/p"
     },
     {
      "name": "Pasta de tomate Giana, 70 g",
@@ -2240,20 +2263,20 @@ window.PRICES = {
      "url": "https://www.auchan.ro/lapte-de-cocos-ampawa-400-ml/p"
     },
     {
-     "name": "Lapte cocos Shan Shi Light, 165 g",
-     "price": 6.99,
-     "pack": 165,
-     "url": "https://www.auchan.ro/lapte-cocos-shan-shi-light-165-g/p"
-    },
-    {
      "name": "Lapte de nuca de cocos Thai Blue Dragon, 400 ml",
      "price": 16.99,
      "pack": 400,
      "url": "https://www.auchan.ro/blue-dragon-thai-lapte-cocos-400-ml/p"
     },
     {
+     "name": "Lapte cocos Shan Shi Light, 165 g",
+     "price": 7.79,
+     "pack": 165,
+     "url": "https://www.auchan.ro/lapte-cocos-shan-shi-light-165-g/p"
+    },
+    {
      "name": "Lapte de cocos Desiam 400 ml",
-     "price": 18.39,
+     "price": 19.29,
      "pack": 400,
      "url": "https://www.auchan.ro/lapte-de-cocos-desiam-400-ml/p"
     }
@@ -2261,27 +2284,27 @@ window.PRICES = {
    "soy_sauce": [
     {
      "name": "Sos de soia Vifon, 230 ml",
-     "price": 8.99,
+     "price": 9.99,
      "pack": 230,
      "url": "https://www.auchan.ro/sos-de-soia-vifon-230ml/p"
     },
     {
+     "name": "Sos de soia inchis Auchan, 150 ml",
+     "price": 7.79,
+     "pack": 150,
+     "url": "https://www.auchan.ro/sos-de-soia-inchis-auchan-150ml/p"
+    },
+    {
+     "name": "Sos de soia deschis Auchan, 150 ml",
+     "price": 7.79,
+     "pack": 150,
+     "url": "https://www.auchan.ro/sos-de-soia-deschis-auchan-150ml/p"
+    },
+    {
      "name": "Sos superior de soia Miyata, 150 ml",
-     "price": 6.99,
+     "price": 7.99,
      "pack": 150,
      "url": "https://www.auchan.ro/sos-superior-de-soia-chainkwo-150-ml/p"
-    },
-    {
-     "name": "Sos de soia fermentat natural Daesang, 200 ml",
-     "price": 12.49,
-     "pack": 200,
-     "url": "https://www.auchan.ro/sos-de-soia-fermentat-natural-daesang-200-ml/p"
-    },
-    {
-     "name": "Sos de soia Maggi Classic, 190 ml",
-     "price": 12.49,
-     "pack": 190,
-     "url": "https://www.auchan.ro/sos-de-soia-maggi-classic-190-ml/p"
     }
    ],
    "rice_vinegar": [
@@ -2293,7 +2316,7 @@ window.PRICES = {
     },
     {
      "name": "Otet din orez Desiam, 200 ml",
-     "price": 12.49,
+     "price": 11.49,
      "pack": 200,
      "url": "https://www.auchan.ro/otet-din-orez-desiam-200-ml/p"
     },
@@ -2312,6 +2335,12 @@ window.PRICES = {
      "url": "https://www.auchan.ro/ulei-de-susan-kaiser-franz-josef-250-ml/p"
     },
     {
+     "name": "Ulei de susan presat la rece Auchan, 250 ml",
+     "price": 24.99,
+     "pack": 250,
+     "url": "https://www.auchan.ro/ulei-de-susan-presat-la-rece-auchan-250ml/p"
+    },
+    {
      "name": "Ulei de susan Kikkoman, 125 ml",
      "price": 25.49,
      "pack": 125,
@@ -2319,7 +2348,7 @@ window.PRICES = {
     },
     {
      "name": "Ulei de susan Shan Shi, 100 g",
-     "price": 24.49,
+     "price": 25.99,
      "pack": 100,
      "url": "https://www.auchan.ro/ulei-de-susan-shan-shi-100-g/p"
     }
@@ -2347,7 +2376,7 @@ window.PRICES = {
     },
     {
      "name": "Sos de peste deSiam, 60 ml",
-     "price": 8.99,
+     "price": 9.99,
      "pack": 60,
      "url": "https://www.auchan.ro/desiam---sos-de-peste-60-ml/p"
     }
@@ -2355,20 +2384,18 @@ window.PRICES = {
    "oyster_sauce": [
     {
      "name": "Sos condimentat de stridii Shan Shi, 200 ml",
-     "price": 25.49,
+     "price": 25.99,
      "pack": 200,
      "url": "https://www.auchan.ro/sos-condimentat-de-stridii-shan-shi-200-ml/p"
     }
    ],
-   "curry_paste": [
-    {
-     "name": "Desiam - Pasta de Curry rosu, 70 g",
-     "price": 14.99,
-     "pack": 70,
-     "url": "https://www.auchan.ro/desiam---pasta-de-curry-rosu-70-g/p"
-    }
-   ],
    "paprika": [
+    {
+     "name": "Boia ardei dulce Orlandos, 100 g",
+     "price": 4.19,
+     "pack": 100,
+     "url": "https://www.auchan.ro/boia-dulce-orlandos-100-g/p"
+    },
     {
      "name": "Boia dulce Cosmin, 100g",
      "price": 5.49,
@@ -2376,22 +2403,16 @@ window.PRICES = {
      "url": "https://www.auchan.ro/boia-dulce-cosmin-100g/p"
     },
     {
-     "name": "Boia de ardei dulce rubin Fuchs, 100g",
-     "price": 8.49,
-     "pack": 100,
-     "url": "https://www.auchan.ro/boia-de-ardei-dulce-rubin-fuchs-100g/p"
-    },
-    {
      "name": "Boia dulce Auchan, 17g",
-     "price": 1.49,
+     "price": 1.64,
      "pack": 17,
      "url": "https://www.auchan.ro/boia-dulce-auchan-17g/p"
     },
     {
-     "name": "Boia de ardei dulce Galeo, 20.4 g",
-     "price": 2.09,
-     "pack": 20.4,
-     "url": "https://www.auchan.ro/galeo-boia-de-ardei-dulce-20-4g/p"
+     "name": "Boia de ardei dulce rubin Fuchs, 100g",
+     "price": 9.99,
+     "pack": 100,
+     "url": "https://www.auchan.ro/boia-de-ardei-dulce-rubin-fuchs-100g/p"
     }
    ],
    "mustard": [
@@ -2409,13 +2430,13 @@ window.PRICES = {
     },
     {
      "name": "Mustar clasic Auchan 300 g",
-     "price": 3.99,
+     "price": 4.39,
      "pack": 300,
      "url": "https://www.auchan.ro/mustar-clasic-auchan-300-g/p"
     },
     {
      "name": "Mustar de masa La Minut, 490g",
-     "price": 8.49,
+     "price": 8.79,
      "pack": 490,
      "url": "https://www.auchan.ro/mustar-de-masa-la-minut-490g/p"
     },
@@ -2429,13 +2450,13 @@ window.PRICES = {
    "mayonnaise": [
     {
      "name": "Sos de maioneza Pouce, 640 g",
-     "price": 7.99,
+     "price": 8.89,
      "pack": 640,
      "url": "https://www.auchan.ro/sos-de-maioneza-pouce-640-g/p"
     },
     {
      "name": "Sos de maioneza Auchan, 450 g",
-     "price": 7.49,
+     "price": 7.99,
      "pack": 450,
      "url": "https://www.auchan.ro/sos-de-maioneza-auchan-450-g/p"
     },
@@ -2446,14 +2467,14 @@ window.PRICES = {
      "url": "https://www.auchan.ro/sos-de-maioneza-heinz-395g/p"
     },
     {
-     "name": "Sos de maioneza cu chili Spring Chilli Mayo, 440 g",
-     "price": 14.49,
-     "pack": 440,
-     "url": "https://www.auchan.ro/sos-de-maioneza-cu-chili-spring-chilli-mayo-440-g/p"
+     "name": "Sos de maioneza Dijamant, 285 ml",
+     "price": 9.99,
+     "pack": 285,
+     "url": "https://www.auchan.ro/sos-de-maioneza-dijamant-285-ml/p"
     },
     {
      "name": "Maioneza cu crema wasabi Saitaku, 160 g",
-     "price": 21.49,
+     "price": 22.99,
      "pack": 160,
      "url": "https://www.auchan.ro/maioneza-cu-crema-wasabi-saitaku-160-g/p"
     }
@@ -2538,6 +2559,12 @@ window.PRICES = {
      "url": "https://www.auchan.ro/gris-din-grau-auchan-500-g/p"
     },
     {
+     "name": "Gris de grau Baneasa, 500 g",
+     "price": 3.49,
+     "pack": 500,
+     "url": "https://www.auchan.ro/gris-baneasa-500-g/p"
+    },
+    {
      "name": "Gris Raftul Bunicii 500g",
      "price": 3.85,
      "pack": 500,
@@ -2550,16 +2577,10 @@ window.PRICES = {
      "url": "https://www.auchan.ro/gris-de-grau-extra-fin-dobrogea-500-g/p"
     },
     {
-     "name": "Gris din grau Titan, 500 g",
-     "price": 4.99,
-     "pack": 500,
-     "url": "https://www.auchan.ro/titan-gris-din-grau-500g/p"
-    },
-    {
-     "name": "Grisine cu sare Pouce, 90 g",
+     "name": "Grisine cu mac Pouce, 90 g",
      "price": 2.19,
      "pack": 90,
-     "url": "https://www.auchan.ro/grisine-cu-sare-pouce-90-g/p"
+     "url": "https://www.auchan.ro/grisine-cu-mac-pouce-90-g/p"
     }
    ],
    "couscous": [
@@ -2584,12 +2605,6 @@ window.PRICES = {
    ],
    "bulgur": [
     {
-     "name": "Bulgur Auchan, 400 g",
-     "price": 5.99,
-     "pack": 400,
-     "url": "https://www.auchan.ro/bulgur-auchan-400g/p"
-    },
-    {
      "name": "Bulgur Legurme, 500 g",
      "price": 7.9,
      "pack": 500,
@@ -2608,10 +2623,10 @@ window.PRICES = {
      "url": "https://www.auchan.ro/bulgur-suntat-500-g/p"
     },
     {
-     "name": "Salata bulgur cu humus si merisoare Auchan, 200 g",
-     "price": 9.49,
+     "name": "Salata bulgur cu humus Auchan, 200 g",
+     "price": 8.99,
      "pack": 200,
-     "url": "https://www.auchan.ro/salata-bulgur-cu-humus-si-merisoare-auchan-200-g/p"
+     "url": "https://www.auchan.ro/salata-bulgur-cu-humus-auchan-200-g/p"
     }
    ],
    "gnocchi": [
@@ -2680,18 +2695,10 @@ window.PRICES = {
      "url": "https://www.auchan.ro/fidea-cuiburi-baneasa-cu-4-oua-200-g/p"
     },
     {
-     "name": "Fidea de preparare rapida cu gust de legume Reeva, 60 g",
+     "name": "Fidea de preparare rapida cu gust de pui  Reeva, 60 g",
      "price": 2.75,
      "pack": 60,
-     "url": "https://www.auchan.ro/fidea-de-preparare-rapida-cu-gust-de-legume--plic-60gr--60buc-bax/p"
-    }
-   ],
-   "shiitake": [
-    {
-     "name": "Ciuperci Shiitake, 100 g",
-     "price": 6.99,
-     "pack": 100,
-     "url": "https://www.auchan.ro/ciuperci-shii-take-100-g/p"
+     "url": "https://www.auchan.ro/fidea-de-preparare-rapida-cu-gust-de-pui--plic-60gr--60buc-bax-reeva/p"
     }
    ],
    "buns": [
@@ -2731,7 +2738,7 @@ window.PRICES = {
    "tahini": [
     {
      "name": "Sos tahini Sebahat, 290 g",
-     "price": 27.49,
+     "price": 26.49,
      "pack": 290,
      "url": "https://www.auchan.ro/sos-tahini-sebahat-290-g/p"
     }
@@ -2744,10 +2751,10 @@ window.PRICES = {
      "url": "https://www.auchan.ro/masline-verzi-in-saramura-auchan-fara-samburi-690-g/p"
     },
     {
-     "name": "Masline negre in saramura Auchan, fara samburi, 350 g",
-     "price": 6.49,
-     "pack": 350,
-     "url": "https://www.auchan.ro/masline-negre-in-saramura-auchan-fara-samburi-350-g/p"
+     "name": "Masline negre in saramura Auchan, fara samburi, 690 g",
+     "price": 11.49,
+     "pack": 690,
+     "url": "https://www.auchan.ro/masline-negre-in-saramura-auchan-fara-samburi-690-g/p"
     },
     {
      "name": "Masline negre fara samburi Vera, 340 g",
@@ -2776,14 +2783,6 @@ window.PRICES = {
      "url": "https://www.auchan.ro/carne-tocata-de-pui-deliciosul-de-vaslui-caserola-700-g/p"
     }
    ],
-   "duck": [
-    {
-     "name": "Piept de rata cu piele, +/- 1 kg",
-     "price": 79.99,
-     "pack": 1000,
-     "url": "https://www.auchan.ro/piept-de-rata-cu-piele-1-kg/p"
-    }
-   ],
    "protein_pudding": [
     {
      "name": "Budinca proteica cu gust de vanilie Muller High Protein, 200 g",
@@ -2806,16 +2805,16 @@ window.PRICES = {
      "url": "https://www.auchan.ro/branza-cottage-olympus-5-5-grasime-180-g/p"
     },
     {
+     "name": "Branza cottage cu smantana Delaco, 3.4% grasime,  175 g",
+     "price": 7.49,
+     "pack": 175,
+     "url": "https://www.auchan.ro/branza-cottage-cu-smantana-delaco-3-4-grasime--175-g/p"
+    },
+    {
      "name": "Branza cottage cu smantana Delaco, 4.5% grasime,  175 g",
      "price": 7.69,
      "pack": 175,
      "url": "https://www.auchan.ro/branza-cottage-cu-smantana-delaco-4-5-grasime--175-g/p"
-    },
-    {
-     "name": "Branza de vaci cottage proteica Arla Protein, 1.5% grasime, 220 g",
-     "price": 11.99,
-     "pack": 220,
-     "url": "https://www.auchan.ro/branza-de-vaci-cottage-proteica-arla-protein-1-5-grasime-220-g/p"
     }
    ],
    "jam": [
@@ -2832,28 +2831,28 @@ window.PRICES = {
      "url": "https://www.auchan.ro/gem-de-capsuni-auchan-370-g/p"
     },
     {
+     "name": "Gem de visine Arovit 360 g",
+     "price": 9.99,
+     "pack": 360,
+     "url": "https://www.auchan.ro/gem-de-visine-arovit-360-g/p"
+    },
+    {
      "name": "Gem de caise Arovit 360 g",
      "price": 9.99,
      "pack": 360,
      "url": "https://www.auchan.ro/gem-de-caise-arovit-360-g/p"
     },
     {
-     "name": "Salata Little Gem, 300 g",
-     "price": 8.49,
-     "pack": 300,
-     "url": "https://www.auchan.ro/salata-little-gem-300-g/p"
-    },
-    {
-     "name": "Gem de caise dietetic Arovit, 225 g",
-     "price": 13.49,
+     "name": "Gem de capsuni dietetic Arovit, 225 g",
+     "price": 14.49,
      "pack": 225,
-     "url": "https://www.auchan.ro/gem-de-caise-dietetic-arovit-225-g/p"
+     "url": "https://www.auchan.ro/gem-de-capsuni-dietetic-arovit-225-g/p"
     }
    ],
    "cocoa": [
     {
      "name": "Cacao pudra Dr.Oetker, 100 g",
-     "price": 11.89,
+     "price": 11.79,
      "pack": 100,
      "url": "https://www.auchan.ro/cacao-neagra-dr--oetker-100-g/p"
     },
@@ -2878,10 +2877,10 @@ window.PRICES = {
      "url": "https://www.auchan.ro/baton-de-ciocolata-neagra-kitkat-70-41-5g/p"
     },
     {
-     "name": "Ciocolata neagra Toblerone Dark, 100 g",
-     "price": 13.49,
-     "pack": 100,
-     "url": "https://www.auchan.ro/ciocolata-neagra-toblerone-dark-100-g/p"
+     "name": "Ciocolata neagra Roshen, 80% cacao, 85 g",
+     "price": 9.99,
+     "pack": 85,
+     "url": "https://www.auchan.ro/ciocolata-neagra-roshen-80-cacao-85g/p"
     },
     {
      "name": "Ciocolata neagra cu menta Torras fara gluten, 75 g",
@@ -2904,6 +2903,12 @@ window.PRICES = {
    ],
    "cauliflower": [
     {
+     "name": "Conopida, +/- 2 kg",
+     "price": 13.99,
+     "pack": 2000,
+     "url": "https://www.auchan.ro/conopida-1-kg/p"
+    },
+    {
      "name": "Conopida in otet Auchan La Masa in Romania, 700 g",
      "price": 9.34,
      "pack": 700,
@@ -2920,6 +2925,12 @@ window.PRICES = {
      "price": 11.29,
      "pack": 450,
      "url": "https://www.auchan.ro/conopida-edenia-450g/p"
+    },
+    {
+     "name": "Burger conopida si broccoli Frosta, 200g",
+     "price": 8.89,
+     "pack": 200,
+     "url": "https://www.auchan.ro/burger-conopida-si-broccoli-frosta-200g/p"
     }
    ],
    "sweet_potato": [
@@ -2943,7 +2954,7 @@ window.PRICES = {
     },
     {
      "name": "Cartofi dulci pai Edenia, 450g",
-     "price": 19.99,
+     "price": 21.39,
      "pack": 450,
      "url": "https://www.auchan.ro/cartofi-dulci-pai-edenia-450g/p"
     },
@@ -2955,6 +2966,12 @@ window.PRICES = {
     }
    ],
    "orange_juice": [
+    {
+     "name": "Suc de portocale Granini, 1 l",
+     "price": 12.99,
+     "pack": 1000,
+     "url": "https://www.auchan.ro/suc-natural-de-portocale-granini-1l-sgr/p"
+    },
     {
      "name": "Suc de portocale Olympus, 0.5 l",
      "price": 7.79,
@@ -2968,16 +2985,10 @@ window.PRICES = {
      "url": "https://www.auchan.ro/suc-natural-de-portocale-santal-1-l/p"
     },
     {
-     "name": "Suc de portocale cu pulpa Auchan, 1 l",
-     "price": 15.99,
-     "pack": 1000,
-     "url": "https://www.auchan.ro/suc-de-portocale-cu-pulpa-auchan-1-l/p"
-    },
-    {
-     "name": "Suc de portocale Santal, 0.5 l",
-     "price": 8.79,
-     "pack": 500,
-     "url": "https://www.auchan.ro/suc-natural-de-portocale-santal-0-5-l/p"
+     "name": "Suc de portocale 100% Pfanner, 2 l",
+     "price": 32.59,
+     "pack": 2000,
+     "url": "https://www.auchan.ro/suc-natural-de-portocale-pfanner-2-l-1/p"
     },
     {
      "name": "Suc de portocale Olympus, 0.25 l",
@@ -3024,13 +3035,13 @@ window.PRICES = {
   "Carrefour": {
    "oats": [
     {
-     "name": "Fulgi De Ovaz 500G Carrefour Original",
+     "name": "Fulgi de ovaz Carrefour Classic 500g",
      "price": 5.59,
      "pack": 500,
      "url": "https://carrefour.ro/catalogsearch/result/?q=fulgi%20ovaz"
     },
     {
-     "name": "Fulgi de ovaz Carrefour Classic 500g",
+     "name": "Fulgi De Ovaz 500G Carrefour Original",
      "price": 5.59,
      "pack": 500,
      "url": "https://carrefour.ro/catalogsearch/result/?q=fulgi%20ovaz"
@@ -3056,8 +3067,8 @@ window.PRICES = {
    ],
    "milk": [
     {
-     "name": "Lapte UHT Prodlacta 3.5% 1L",
-     "price": 8.99,
+     "name": "Lapte eco UHT 3.8%grasime Carrefour Bio 1L",
+     "price": 7.95,
      "pack": 1000,
      "url": "https://carrefour.ro/catalogsearch/result/?q=lapte%20integral%201l"
     },
@@ -3068,14 +3079,14 @@ window.PRICES = {
      "url": "https://carrefour.ro/catalogsearch/result/?q=lapte%20integral%201l"
     },
     {
-     "name": "Lapte UHT Fulga 1.5% grasime 1L",
-     "price": 9.59,
+     "name": "Lapte UHT Prodlacta 3.5% 1L",
+     "price": 9.39,
      "pack": 1000,
      "url": "https://carrefour.ro/catalogsearch/result/?q=lapte%20integral%201l"
     },
     {
-     "name": "Lapte UHT Fulga 3.5% grasime 1L",
-     "price": 10.99,
+     "name": "Lapte UHT Fulga 1.5% grasime 1L",
+     "price": 9.59,
      "pack": 1000,
      "url": "https://carrefour.ro/catalogsearch/result/?q=lapte%20integral%201l"
     }
@@ -3086,6 +3097,14 @@ window.PRICES = {
      "price": 9.99,
      "pack": 90,
      "url": "https://carrefour.ro/catalogsearch/result/?q=iaurt%20grecesc"
+    }
+   ],
+   "banana": [
+    {
+     "name": "Tymbark mousse de mere, banane, maracuja si lam 200G",
+     "price": 4.09,
+     "pack": 200,
+     "url": "https://carrefour.ro/catalogsearch/result/?q=banane"
     }
    ],
    "egg": [
@@ -3124,12 +3143,6 @@ window.PRICES = {
      "url": "https://carrefour.ro/catalogsearch/result/?q=orez%20bob%20lung"
     },
     {
-     "name": "Deroni Orez Camolino 900G",
-     "price": 8.09,
-     "pack": 900,
-     "url": "https://carrefour.ro/catalogsearch/result/?q=orez%20bob%20lung"
-    },
-    {
      "name": "Orez Bob cu Bob Rotund Scotti 1kg",
      "price": 10.49,
      "pack": 1000,
@@ -3139,6 +3152,12 @@ window.PRICES = {
      "name": "Orez basmati Deroni 500g",
      "price": 5.99,
      "pack": 500,
+     "url": "https://carrefour.ro/catalogsearch/result/?q=orez%20bob%20lung"
+    },
+    {
+     "name": "Orez Bob cu Bob Mare Riso Scotti 1 kg",
+     "price": 11.99,
+     "pack": 1000,
      "url": "https://carrefour.ro/catalogsearch/result/?q=orez%20bob%20lung"
     },
     {
@@ -3348,6 +3367,12 @@ window.PRICES = {
      "price": 7.99,
      "pack": 190,
      "url": "https://carrefour.ro/catalogsearch/result/?q=morcovi"
+    },
+    {
+     "name": "Meniu Bio Piure De Morcovi Cartofi Si Somon 400g",
+     "price": 16.89,
+     "pack": 400,
+     "url": "https://carrefour.ro/catalogsearch/result/?q=morcovi"
     }
    ],
    "oil": [
@@ -3426,12 +3451,18 @@ window.PRICES = {
      "price": 6.99,
      "pack": 500,
      "url": "https://carrefour.ro/catalogsearch/result/?q=mere"
+    },
+    {
+     "name": "Spuma bord satin, mere verzi, Carplan 500ml",
+     "price": 24.9,
+     "pack": 500,
+     "url": "https://carrefour.ro/catalogsearch/result/?q=mere"
     }
    ],
    "nuts": [
     {
      "name": "Miez de nuca Carrefour la Piata 500g",
-     "price": 24.99,
+     "price": 29.99,
      "pack": 500,
      "url": "https://carrefour.ro/catalogsearch/result/?q=miez%20nuca"
     },
@@ -3577,13 +3608,13 @@ window.PRICES = {
     },
     {
      "name": "Tortilla medie grau Santa Maria, 8 buc, 320g",
-     "price": 17.99,
+     "price": 18.99,
      "pack": 8,
      "url": "https://carrefour.ro/catalogsearch/result/?q=tortilla%20grau"
     },
     {
      "name": "Tortilla cu faina grau La Fiesta 320g",
-     "price": 17.99,
+     "price": 18.99,
      "pack": 6,
      "url": "https://carrefour.ro/catalogsearch/result/?q=tortilla%20grau"
     }
@@ -3622,6 +3653,12 @@ window.PRICES = {
      "url": "https://carrefour.ro/catalogsearch/result/?q=bagheta"
     },
     {
+     "name": "Bagheta cu diadema",
+     "price": 9.99,
+     "pack": 1,
+     "url": "https://carrefour.ro/catalogsearch/result/?q=bagheta"
+    },
+    {
      "name": "Bagheta luminoasa K POP, 22 cm, Mov",
      "price": 99.9,
      "pack": 1,
@@ -3629,6 +3666,12 @@ window.PRICES = {
     }
    ],
    "avocado": [
+    {
+     "name": "Spuma de ras Intesa Pour Homme Avocado Oil Shaving Foam 300ml",
+     "price": 14.49,
+     "pack": 1,
+     "url": "https://carrefour.ro/catalogsearch/result/?q=avocado"
+    },
     {
      "name": "Spray Belton Premium 400 ml 163 avocado",
      "price": 24.9,
@@ -3869,7 +3912,7 @@ window.PRICES = {
    "cream": [
     {
      "name": "Smantana pentru gatit Gran Cucina 500ml",
-     "price": 12.99,
+     "price": 12.05,
      "pack": 500,
      "url": "https://carrefour.ro/catalogsearch/result/?q=smantana%20pentru%20gatit"
     },
@@ -3898,27 +3941,9 @@ window.PRICES = {
      "price": 17.49,
      "pack": 500,
      "url": "https://carrefour.ro/catalogsearch/result/?q=smantana%2020%25"
-    },
-    {
-     "name": "Chio Oven Smantana&Ceapa 100G",
-     "price": 8.89,
-     "pack": 100,
-     "url": "https://carrefour.ro/catalogsearch/result/?q=smantana%2020%25"
     }
    ],
    "sugar": [
-    {
-     "name": "Zahar alb, Carrefour Classic, 1kg",
-     "price": 4.19,
-     "pack": 1000,
-     "url": "https://carrefour.ro/catalogsearch/result/?q=zahar%20alb"
-    },
-    {
-     "name": "Zahar cristal punga hartie Diamant 1kg",
-     "price": 4.69,
-     "pack": 1000,
-     "url": "https://carrefour.ro/catalogsearch/result/?q=zahar%20alb"
-    },
     {
      "name": "Zahar fin Brilliant Diamant 1kg",
      "price": 5.39,
@@ -3932,8 +3957,20 @@ window.PRICES = {
      "url": "https://carrefour.ro/catalogsearch/result/?q=zahar%20alb"
     },
     {
+     "name": "Zahar Alb Baghete Carrefour Classic, 400g",
+     "price": 5.89,
+     "pack": 400,
+     "url": "https://carrefour.ro/catalogsearch/result/?q=zahar%20alb"
+    },
+    {
+     "name": "Baghete Zahar Alb Diamant 1Kg",
+     "price": 16.49,
+     "pack": 1000,
+     "url": "https://carrefour.ro/catalogsearch/result/?q=zahar%20alb"
+    },
+    {
      "name": "Baghete Zahar Alb Diamant 50x5g",
-     "price": 4.99,
+     "price": 4.79,
      "pack": 250,
      "url": "https://carrefour.ro/catalogsearch/result/?q=zahar%20alb"
     }
@@ -3947,7 +3984,7 @@ window.PRICES = {
     },
     {
      "name": "Kamis praf de copt 11g",
-     "price": 1.19,
+     "price": 1.09,
      "pack": 11,
      "url": "https://carrefour.ro/catalogsearch/result/?q=praf%20de%20copt"
     },
@@ -3978,15 +4015,15 @@ window.PRICES = {
      "url": "https://carrefour.ro/catalogsearch/result/?q=scortisoara%20macinata"
     },
     {
-     "name": "Scortisoara macinata Kotanyi 25g",
-     "price": 3.05,
-     "pack": 25,
+     "name": "Scortisoara macinata Cosmin 15g",
+     "price": 1.79,
+     "pack": 15,
      "url": "https://carrefour.ro/catalogsearch/result/?q=scortisoara%20macinata"
     },
     {
-     "name": "Heidi Winter Portocala&Scortisoara 90G",
-     "price": 10.99,
-     "pack": 90,
+     "name": "Scortisoara macinata Kotanyi 25g",
+     "price": 3.05,
+     "pack": 25,
      "url": "https://carrefour.ro/catalogsearch/result/?q=scortisoara%20macinata"
     }
    ],
@@ -4030,12 +4067,6 @@ window.PRICES = {
      "url": "https://carrefour.ro/catalogsearch/result/?q=ulei%20floarea%20soarelui"
     },
     {
-     "name": "Ulei de floarea soarelui Unisol 1L",
-     "price": 9.19,
-     "pack": 1000,
-     "url": "https://carrefour.ro/catalogsearch/result/?q=ulei%20floarea%20soarelui"
-    },
-    {
      "name": "Floriol ulei de floarea-soarelui natural bogat in vitamina E, 2L",
      "price": 18.59,
      "pack": 2000,
@@ -4044,6 +4075,12 @@ window.PRICES = {
     {
      "name": "Ulei de floarea soarelui Spornic Omega 9, 1 l",
      "price": 9.89,
+     "pack": 1000,
+     "url": "https://carrefour.ro/catalogsearch/result/?q=ulei%20floarea%20soarelui"
+    },
+    {
+     "name": "Ulei din floarea-soarelui Spornic La Foc Mare 1 L",
+     "price": 11.6,
      "pack": 1000,
      "url": "https://carrefour.ro/catalogsearch/result/?q=ulei%20floarea%20soarelui"
     },
@@ -4103,7 +4140,7 @@ window.PRICES = {
    "coconut_milk": [
     {
      "name": "Lapte de cocos Ampawa 400ml",
-     "price": 9.89,
+     "price": 12.49,
      "pack": 400,
      "url": "https://carrefour.ro/catalogsearch/result/?q=lapte%20de%20cocos"
     },
@@ -4374,14 +4411,14 @@ window.PRICES = {
      "url": "https://carrefour.ro/catalogsearch/result/?q=vin%20rosu%20sec"
     },
     {
-     "name": "Vin rosu sec, Domeniile Blaga Cabernet Sauvignon&Merlot, 0.75L",
-     "price": 22.49,
+     "name": "Vin Rosu Sec. X+Y. Feteasca Neagra 0.75l",
+     "price": 23.9,
      "pack": 750,
      "url": "https://carrefour.ro/catalogsearch/result/?q=vin%20rosu%20sec"
     },
     {
-     "name": "Vin Rosu Sec. X+Y. Feteasca Neagra 0.75l",
-     "price": 23.9,
+     "name": "Vin rosu sec Petit Chateau Cristi Saperavi, 0.75 L",
+     "price": 25.49,
      "pack": 750,
      "url": "https://carrefour.ro/catalogsearch/result/?q=vin%20rosu%20sec"
     },
@@ -4400,6 +4437,12 @@ window.PRICES = {
      "url": "https://carrefour.ro/catalogsearch/result/?q=gris"
     },
     {
+     "name": "Gris de grau dur Panzani, 500g",
+     "price": 7.19,
+     "pack": 500,
+     "url": "https://carrefour.ro/catalogsearch/result/?q=gris"
+    },
+    {
      "name": "Gris Alb Bio 600G Pronat",
      "price": 9.19,
      "pack": 600,
@@ -4409,12 +4452,6 @@ window.PRICES = {
      "name": "Gris Bio din grau integral veritabil, 600 g, Pronat",
      "price": 9.35,
      "pack": 600,
-     "url": "https://carrefour.ro/catalogsearch/result/?q=gris"
-    },
-    {
-     "name": "Gris de grau dur Panzani, 500g",
-     "price": 7.99,
-     "pack": 500,
      "url": "https://carrefour.ro/catalogsearch/result/?q=gris"
     },
     {
@@ -4461,7 +4498,7 @@ window.PRICES = {
    "vermicelli": [
     {
      "name": "Fidea Szatmari Teszta 200G",
-     "price": 3.79,
+     "price": 4.09,
      "pack": 200,
      "url": "https://carrefour.ro/catalogsearch/result/?q=fidea"
     },
@@ -4523,7 +4560,7 @@ window.PRICES = {
    "tahini": [
     {
      "name": "Sos tahini Sebahat 290 g",
-     "price": 26.49,
+     "price": 27.49,
      "pack": 290,
      "url": "https://carrefour.ro/catalogsearch/result/?q=tahini"
     }
@@ -4613,7 +4650,7 @@ window.PRICES = {
     },
     {
      "name": "Happy Lea Napolitana Fara Zahar Cacao 95G",
-     "price": 7.69,
+     "price": 7.99,
      "pack": 95,
      "url": "https://carrefour.ro/catalogsearch/result/?q=cacao%20pudra"
     }
@@ -4632,15 +4669,15 @@ window.PRICES = {
      "url": "https://carrefour.ro/catalogsearch/result/?q=ciocolata%20neagra"
     },
     {
-     "name": "Ciocolata Neagra Alpinella 90g",
-     "price": 6.99,
-     "pack": 90,
+     "name": "Ciocolata neagra Poiana 80g",
+     "price": 5.99,
+     "pack": 80,
      "url": "https://carrefour.ro/catalogsearch/result/?q=ciocolata%20neagra"
     },
     {
-     "name": "Ciocolata neagra cu alune intregi Carrefour Extra, 200g",
-     "price": 17.99,
-     "pack": 200,
+     "name": "Ciocolata Neagra Alpinella 90g",
+     "price": 6.99,
+     "pack": 90,
      "url": "https://carrefour.ro/catalogsearch/result/?q=ciocolata%20neagra"
     },
     {
@@ -4671,7 +4708,7 @@ window.PRICES = {
     },
     {
      "name": "Hipp Hippis Piure mar, persica, fructe de padure, 100 g",
-     "price": 6.45,
+     "price": 6.65,
      "pack": 100,
      "url": "https://carrefour.ro/catalogsearch/result/?q=fructe%20de%20padure%20congelate"
     }
@@ -4725,7 +4762,7 @@ window.PRICES = {
    "matcha": [
     {
      "name": "Piure Nutrino Lab 180G Matcha Energy Boost Mix",
-     "price": 12.99,
+     "price": 13.99,
      "pack": 180,
      "url": "https://carrefour.ro/catalogsearch/result/?q=ceai%20matcha"
     },
@@ -4770,34 +4807,29 @@ window.PRICES = {
    ]
   },
   "Kaufland": {
-   "milk": [
+   "oats": [
     {
-     "name": "Olympus lapte\n1,5 l 1,5 l",
-     "price": 12.49,
-     "pack": 1500,
+     "name": "Sano Vita fulgi de ovăz fini\n750 g",
+     "price": 10.99,
+     "pack": 750,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
-    },
+    }
+   ],
+   "milk": [
     {
-     "name": "Zuzu Lapte fără lactoză\n1l 1l",
-     "price": 8.99,
+     "name": "Lacto Fresh Lapte 3,5%\n1 l 1 l",
+     "price": 6.29,
      "pack": 1000,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     }
    ],
-   "yogurt": [
+   "egg": [
     {
-     "name": "Covalact Iaurt cremos\n900g 900g",
-     "price": 9.79,
-     "pack": 900,
-     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
-     "promo": true
-    },
-    {
-     "name": "Muller Supreme iaurt  cireșe\n150g 150g",
-     "price": 4.59,
-     "pack": 150,
+     "name": "Aviputna Ouă din ogradă M, cod 2\n20 buc 20 buc",
+     "price": 19.99,
+     "pack": 20,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     }
@@ -4809,150 +4841,273 @@ window.PRICES = {
      "pack": 1000,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
+    },
+    {
+     "name": "Atifco Orez sarmale 1 kg",
+     "price": 6.59,
+     "pack": 1000,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
     }
    ],
-   "chickpea": [
+   "pasta": [
     {
-     "name": "NATURA Năut decojit 500 g",
+     "name": "LA MOLISANA Paste mezzi rigatoni\nn 32 500 g",
      "price": 4.99,
      "pack": 500,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "tuna": [
+    {
+     "name": "Rio Mare Ton\nîn ulei de măsline 3 x 80 g",
+     "price": 22.39,
+     "pack": 240,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     }
    ],
    "salmon": [
     {
-     "name": "Dayseaday File somon\n3x125g 3x125g",
-     "price": 59.99,
-     "pack": 375,
+     "name": "K-Gold somon în aluat\ncu mărar 700 g",
+     "price": 39.99,
+     "pack": 700,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     }
    ],
    "potato": [
     {
-     "name": "Cartofi roşii plasă 5 kg\ncalitatea I plasă 5kg",
-     "price": 9.99,
-     "pack": 5000,
-     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
-     "promo": true
-    },
-    {
-     "name": "Aviko Cartofi Original\npentru Airfryer 600 g 600 g",
-     "price": 8.49,
-     "pack": 600,
+     "name": "Rusty skinny\ncartofi 2,5 kg 2,5 kg",
+     "price": 16.99,
+     "pack": 2500,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     }
    ],
-   "ham": [
+   "pepper": [
     {
-     "name": "Wein Şuncă 200 g",
-     "price": 5.49,
-     "pack": 200,
-     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
-     "promo": true
-    }
-   ],
-   "noodles": [
-    {
-     "name": "Băneasa Tăiţei\nde casã cuiburi 200 g",
-     "price": 2.99,
-     "pack": 200,
-     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
-     "promo": true
-    }
-   ],
-   "flour": [
-    {
-     "name": "RAFTUL BUNICII Făină de grâu tip 000\n2 kg 2 kg",
-     "price": 4.69,
-     "pack": 2000,
-     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
-     "promo": true
-    }
-   ],
-   "polenta": [
-    {
-     "name": "K-Classic Mălai\n1 kg 1 kg",
-     "price": 1.79,
-     "pack": 1000,
-     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
-     "promo": true
-    }
-   ],
-   "fresh_tomato": [
-    {
-     "name": "Cartofi roşii plasă 5 kg\ncalitatea I plasă 5kg",
-     "price": 9.99,
-     "pack": 5000,
-     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
-     "promo": true
-    }
-   ],
-   "beetroot": [
-    {
-     "name": "Santal kiddo Băut răcorit necarbo\nmăr, sfeclă roșie, căpșune 0,20 l",
-     "price": 3.59,
-     "pack": 200,
-     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
-     "promo": true
-    }
-   ],
-   "lemon": [
-    {
-     "name": "Lămâi netratate 500g\ncalitatea I pachet 500 g",
-     "price": 4.99,
-     "pack": 500,
-     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
-     "promo": true
-    }
-   ],
-   "cheese_slices": [
-    {
-     "name": "Dublin Dairy Cheddar de vacă Irish alb\n48% grăsime, 100 g 100 g",
+     "name": "Ardei picanţi florini cu brânză 100 g",
      "price": 5.99,
      "pack": 100,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     }
    ],
+   "oil": [
+    {
+     "name": "Costa d`Oro Ulei de măsline 1 l",
+     "price": 39.99,
+     "pack": 1000,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "apple": [
+    {
+     "name": "Mere Granny Smith 1 kg pachet 1 kg",
+     "price": 11.99,
+     "plus": 8.99,
+     "pack": 1000,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "nuts": [
+    {
+     "name": "TRANSILVANIA NUTS Miez de nucă\n250 g 250 g",
+     "price": 19.99,
+     "pack": 250,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "beef_stew": [
+    {
+     "name": "Sano Vita fulgi de ovăz fini\n750 g",
+     "price": 10.99,
+     "pack": 750,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "ham": [
+    {
+     "name": "Meda Şuncă de Praga\n100gr 100gr",
+     "price": 5.99,
+     "pack": 100,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "flour": [
+    {
+     "name": "Grania Făină tip 000 1 kg",
+     "price": 2.59,
+     "pack": 1000,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "eggplant": [
+    {
+     "name": "Farm Freez vinete\ncongelate 400 g 400 g",
+     "price": 4.79,
+     "pack": 400,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "lemon": [
+    {
+     "name": "Biborțeni Băut carbogazoasă soc lamâie\n1 l 1 l",
+     "price": 5.52,
+     "plus": 4.29,
+     "pack": 1000,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "frozen_peas": [
+    {
+     "name": "Edenia Mazăre fină\n1,33 kg 1,33 kg",
+     "price": 18.29,
+     "pack": 1330,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "butter": [
+    {
+     "name": "Lurpak Unt/Amestec tartinabil 200 g",
+     "price": 10.99,
+     "pack": 200,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "sour_cream": [
+    {
+     "name": "Sanovita Mini Rondele Orez\nsmântână și ceapă 65 g",
+     "price": 7.99,
+     "pack": 65,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
    "telemea": [
     {
-     "name": "Lacto Fresh Telemea de vacă sărată\n42% grăsime, 100 g 100 g",
-     "price": 2.09,
+     "name": "Lacto Fresh Telemea de capră și vacă\n41% grăsime, 100 g 100 g",
+     "price": 2.99,
      "pack": 100,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     },
     {
-     "name": "Plaiurile Moldovei Telemea de oaie\n47% grăsime, 100 g 100 g",
-     "price": 5.59,
-     "pack": 100,
+     "name": "Cris-Tim Telemea din lapte de vacă\n48% grăsime, 350 g 350 g",
+     "price": 12.59,
+     "pack": 350,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    },
+    {
+     "name": "Delaco telemea de oaie\n55% grăsime 400g 400g",
+     "price": 37.89,
+     "plus": 31.39,
+     "pack": 400,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "sugar": [
+    {
+     "name": "Sugars of the World Zahăr cubic 1 kg",
+     "price": 8.29,
+     "pack": 1000,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "tomato_paste": [
+    {
+     "name": "K-Classic Pastă de tomate\n24% 720 g 720 g",
+     "price": 5.99,
+     "pack": 720,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "mustard": [
+    {
+     "name": "La Minut Muştar 290 / 300 g",
+     "price": 4.49,
+     "pack": 300,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "mayonnaise": [
+    {
+     "name": "Hellman&#39;s Sos de maioneză\nvegan 330 g",
+     "price": 14.99,
+     "pack": 330,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "peanuts": [
+    {
+     "name": "Soltino Arahide 500 g",
+     "price": 9.49,
+     "pack": 500,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     }
    ],
    "red_wine": [
     {
-     "name": "Via del Molino Vin alb / roșu / rosé 5 l",
-     "price": 44.99,
-     "pack": 5000,
+     "name": "El Carisma Vin roșu sec Tempranillo\n3 l 3 l",
+     "price": 21.99,
+     "pack": 3000,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     },
     {
-     "name": "Crama Stârmina Vin alb / roșu / rosé 3 l",
-     "price": 34.99,
-     "pack": 3000,
+     "name": "Voscarini Vin roşu sec\nnecarbogazoasă 0,75 l",
+     "price": 13.99,
+     "pack": 750,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    },
+    {
+     "name": "Sec de Murfatlar Vin roșu / alb / rosé 0,75 l",
+     "price": 15.99,
+     "pack": 750,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    },
+    {
+     "name": "Astrum Cervi Vin roşu\n0,75 l 0,75 l",
+     "price": 16.99,
+     "pack": 750,
+     "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
+     "promo": true
+    }
+   ],
+   "semolina": [
+    {
+     "name": "Băneasa Griş de grâu 500 g",
+     "price": 2.99,
+     "pack": 500,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     }
    ],
    "puff_pastry": [
     {
-     "name": "Bonito Aluat foietaj 2 x 400 g",
-     "price": 6.99,
+     "name": "Linco Aluat foietaj 800 g",
+     "price": 10.79,
      "pack": 800,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
@@ -4960,34 +5115,34 @@ window.PRICES = {
    ],
    "olives": [
     {
-     "name": "Măsline negre Mamouth 100 G",
-     "price": 1.79,
+     "name": "Măsline negre Colosal 100 g",
+     "price": 1.59,
      "pack": 100,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     },
     {
-     "name": "Măsline mix tricolori 100 G",
-     "price": 6.49,
+     "name": "Măsline Kalamata calibru 201 / 260 100 g",
+     "price": 1.99,
      "pack": 100,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     }
    ],
-   "cocoa": [
+   "chocolate": [
     {
-     "name": "7 Days Minicroissant\nCacao 300 g",
-     "price": 13.59,
-     "pack": 300,
+     "name": "Heidi Ciocolată Neagră\n37 g",
+     "price": 4.79,
+     "pack": 37,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     }
    ],
-   "green_beans": [
+   "orange": [
     {
-     "name": "Edenia Fasole verde întreagă\n1,33 kg 1,33 kg",
-     "price": 17.99,
-     "pack": 1330,
+     "name": "Portocale plasă 2 kg\nNerec.consumul cojii plasă 2kg",
+     "price": 9.99,
+     "pack": 2000,
      "url": "https://www.kaufland.ro/oferte/oferte-saptamanale/saptamana-curenta.html",
      "promo": true
     }
